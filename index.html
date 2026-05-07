@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Founder’s Toolkit</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>AI Founders Toolkit</h1>
+      <p>Start to collect feedback on my problem.</p>
+    </header>
+
+    <form id="feedbackForm" class="card">
+      <label for="problemInput">Problem you are solving</label>
+      <textarea id="problemInput" rows="4" placeholder="Describe the problem your business idea solves..."></textarea>
+
+      <div class="feedback-group">
+        <h3>Stakeholder 1</h3>
+        <div>
+          <label for="stakeholder1Name">Name or Role</label>
+          <input id="stakeholder1Name" type="text" placeholder="Name or role" />
+        </div>
+        <div>
+          <label for="resonate1">Does this problem resonate with them?</label>
+          <textarea id="resonate1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="aspects1">What aspects do they think matter most?</label>
+          <textarea id="aspects1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="concerns1">What questions or concerns come to mind?</label>
+          <textarea id="concerns1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="missing1">What are you missing about this problem?</label>
+          <textarea id="missing1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+      </div>
+
+      <div class="feedback-group">
+        <h3>Stakeholder 2</h3>
+        <div>
+          <label for="stakeholder2Name">Name or Role</label>
+          <input id="stakeholder2Name" type="text" placeholder="Name or role" />
+        </div>
+        <div>
+          <label for="resonate2">Does this problem resonate with them?</label>
+          <textarea id="resonate2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="aspects2">What aspects do they think matter most?</label>
+          <textarea id="aspects2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="concerns2">What questions or concerns come to mind?</label>
+          <textarea id="concerns2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="missing2">What are you missing about this problem?</label>
+          <textarea id="missing2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+      </div>
+
+      <button type="submit">Save Problem and Feedback</button>
+    </form>
+
+    <section id="result" class="card hidden">
+      <h2>Collected Feedback</h2>
+      <div class="result-item">
+        <h3>Problem</h3>
+        <p id="resultProblem"></p>
+      </div>
+      <div class="result-item">
+        <h3>Stakeholder 1: <span id="resultStakeholder1Name"></span></h3>
+        <div class="feedback-details">
+          <p><strong>Does this problem resonate with them?</strong></p>
+          <p id="resultResonate1"></p>
+          <p><strong>What aspects do they think matter most?</strong></p>
+          <p id="resultAspects1"></p>
+          <p><strong>What questions or concerns come to mind?</strong></p>
+          <p id="resultConcerns1"></p>
+          <p><strong>What are you missing about this problem?</strong></p>
+          <p id="resultMissing1"></p>
+        </div>
+      </div>
+      <div class="result-item">
+        <h3>Stakeholder 2: <span id="resultStakeholder2Name"></span></h3>
+        <div class="feedback-details">
+          <p><strong>Does this problem resonate with them?</strong></p>
+          <p id="resultResonate2"></p>
+          <p><strong>What aspects do they think matter most?</strong></p>
+          <p id="resultAspects2"></p>
+          <p><strong>What questions or concerns come to mind?</strong></p>
+          <p id="resultConcerns2"></p>
+          <p><strong>What are you missing about this problem?</strong></p>
+          <p id="resultMissing2"></p>
+        </div>
+      </div>
+      <button id="resetButton" class="secondary">Start a new idea</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
