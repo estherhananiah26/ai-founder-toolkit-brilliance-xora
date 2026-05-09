@@ -16,7 +16,7 @@ const resultEasiest1 = document.getElementById('resultEasiest1');
 const resultAlternative2 = document.getElementById('resultAlternative2');
 const resultEasiest2 = document.getElementById('resultEasiest2');
 
-const STORAGE_KEY = 'founderToolkitFeedbackRecords';
+const STORAGE_KEY = 'feedback_records';
 
 function escapeHTML(value) {
   return String(value)
