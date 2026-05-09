@@ -89,6 +89,41 @@ button.secondary {
   width: auto;
 }
 
+.records-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.record-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 18px;
+}
+
+.record-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.record-field {
+  margin-bottom: 14px;
+}
+
+.record-label {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.empty-state {
+  margin: 0;
+  color: #6b7280;
+}
+
 .result-item {
   margin-bottom: 18px;
 }

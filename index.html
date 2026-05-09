@@ -20,10 +20,6 @@
       <div class="feedback-group">
         <h3>Stakeholder 1</h3>
         <div>
-          <label for="stakeholder1Name">Name or Role</label>
-          <input id="stakeholder1Name" type="text" placeholder="Name or role" />
-        </div>
-        <div>
           <label for="resonate1">Does this problem resonate with them?</label>
           <textarea id="resonate1" rows="2" placeholder="Enter feedback..."></textarea>
         </div>
@@ -39,15 +35,43 @@
           <label for="missing1">What are you missing about this problem?</label>
           <textarea id="missing1" rows="2" placeholder="Enter feedback..."></textarea>
         </div>
+        <div>
+          <label for="alternative1">What would you do if this solution don't exists (Do you have an alternative)?</label>
+          <textarea id="alternative1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="easiest1">If yes which would be your easiest choice?</label>
+          <textarea id="easiest1" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
       </div>
 
       <div class="feedback-group">
         <h3>Stakeholder 2</h3>
         <div>
-          <label for="stakeholder2Name">Name or Role</label>
-          <input id="stakeholder2Name" type="text" placeholder="Name or role" />
+          <label for="resonate2">Does this problem resonate with them?</label>
+          <textarea id="resonate2" rows="2" placeholder="Enter feedback..."></textarea>
         </div>
         <div>
+          <label for="aspects2">What aspects do they think matter most?</label>
+          <textarea id="aspects2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="concerns2">What questions or concerns come to mind?</label>
+          <textarea id="concerns2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="missing2">What are you missing about this problem?</label>
+          <textarea id="missing2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="alternative2">What would you do if this solution don't exists (Do you have an alternative)?</label>
+          <textarea id="alternative2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+        <div>
+          <label for="easiest2">If yes which would be your easiest choice?</label>
+          <textarea id="easiest2" rows="2" placeholder="Enter feedback..."></textarea>
+        </div>
+      </div>
           <label for="resonate2">Does this problem resonate with them?</label>
           <textarea id="resonate2" rows="2" placeholder="Enter feedback..."></textarea>
         </div>
@@ -68,6 +92,13 @@
       <button type="submit">Save Problem and Feedback</button>
     </form>
 
+    <section id="recordsSection" class="card">
+      <h2>Saved Feedback Records</h2>
+      <div id="recordsList" class="records-list">
+        <p class="empty-state">No saved feedback records yet.</p>
+      </div>
+    </section>
+
     <section id="result" class="card hidden">
       <h2>Collected Feedback</h2>
       <div class="result-item">
@@ -75,7 +106,7 @@
         <p id="resultProblem"></p>
       </div>
       <div class="result-item">
-        <h3>Stakeholder 1: <span id="resultStakeholder1Name"></span></h3>
+        <h3>Stakeholder 1</h3>
         <div class="feedback-details">
           <p><strong>Does this problem resonate with them?</strong></p>
           <p id="resultResonate1"></p>
@@ -85,10 +116,14 @@
           <p id="resultConcerns1"></p>
           <p><strong>What are you missing about this problem?</strong></p>
           <p id="resultMissing1"></p>
+          <p><strong>What would you do if this solution don't exists (Do you have an alternative)?</strong></p>
+          <p id="resultAlternative1"></p>
+          <p><strong>If yes which would be your easiest choice?</strong></p>
+          <p id="resultEasiest1"></p>
         </div>
       </div>
       <div class="result-item">
-        <h3>Stakeholder 2: <span id="resultStakeholder2Name"></span></h3>
+        <h3>Stakeholder 2</h3>
         <div class="feedback-details">
           <p><strong>Does this problem resonate with them?</strong></p>
           <p id="resultResonate2"></p>
@@ -98,6 +133,10 @@
           <p id="resultConcerns2"></p>
           <p><strong>What are you missing about this problem?</strong></p>
           <p id="resultMissing2"></p>
+          <p><strong>What would you do if this solution don't exists (Do you have an alternative)?</strong></p>
+          <p id="resultAlternative2"></p>
+          <p><strong>If yes which would be your easiest choice?</strong></p>
+          <p id="resultEasiest2"></p>
         </div>
       </div>
       <button id="resetButton" class="secondary">Start a new idea</button>
